@@ -21,8 +21,8 @@ A worked example output is in [`examples/jasmine-community-during-reading.md`](e
 ## Quick start
 
 ```bash
-git clone <this-repo>
-cd waypoint-challenge
+git clone https://github.com/manmindersingh01/Waypoint_Challenge.git
+cd Waypoint_Challenge
 npm install
 npm run build
 ```
@@ -237,4 +237,5 @@ Each example ends with an **Appendix — grounding** table that traces every rec
 
 ## Submission
 
-Author: Manminder Singh
+**Repo:** https://github.com/manmindersingh01/Waypoint_Challenge
+**Author:** Manminder Singh ([@manmindersingh01](https://github.com/manmindersingh01))
