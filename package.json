@@ -1,0 +1,33 @@
+{
+  "name": "waypoint-iep-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that helps Claude turn a generic lesson into student-specific instructional modifications grounded in an IEP.",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "waypoint-iep-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "smoke": "node scripts/smoke-test.mjs",
+    "pretest": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "@vitest/coverage-v8": "^4.1.5",
+    "typescript": "^5.6.3",
+    "vitest": "^4.1.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

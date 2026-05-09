@@ -1,0 +1,278 @@
+{
+  "id": "jasmine",
+  "student": {
+    "name": "Jasmine Regina Bailey",
+    "first_name": "Jasmine",
+    "preferred_name": "Jasmine",
+    "dob": "2013-09-22",
+    "age": 12,
+    "grade": "7",
+    "sasid": "35110GST",
+    "primary_language": "English",
+    "language_of_instruction": "English",
+    "english_learner": false,
+    "school": "Riverstone Prep Public Middle School",
+    "case_manager": "Marisol Gutierrez-Stone",
+    "iep_dates": { "from": "2025-12-09", "to": "2026-12-08" }
+  },
+  "disability": {
+    "primary": "Health Impairment",
+    "impact_summary": "Affects attention, task initiation, focus, stamina, and study skills. Can lead to avoidance behaviors, withdrawal from instruction, and trouble with adaptability and task initiation. Impacts all content areas without appropriate accommodations and supports.",
+    "requires_assistive_technology": false,
+    "requires_aac": false
+  },
+  "concerns": {
+    "student": "Jasmine has no concerns at this time.",
+    "parent": "Jasmine's mom is concerned about her grades and her ability to keep up with grade-level work."
+  },
+  "vision": {
+    "student_this_year": {
+      "math": "Get faster at multi-step problems.",
+      "ela": "Read books that aren't too easy and be able to understand them.",
+      "science": "Do more lab experiments and write about what I see.",
+      "history": "Learn how to take better notes."
+    },
+    "student_long_term": [
+      "Get 3's in all classes (mastery on Riverstone's standards-based grading).",
+      "Ask for help when stuck instead of giving up."
+    ],
+    "team_this_year": "Support Jasmine in improving her grades in all subject areas. Continue to encourage her to attend small groups for Math and ELA.",
+    "team_long_term": "Graduate from Riverstone Prep Middle School and attend Riverstone Prep High School."
+  },
+  "present_levels": {
+    "academics": {
+      "summary": "Attends school regularly and shows up ready to learn. When calm and focused, contributes thoughtful comments. Open to feedback especially during 1-on-1 check-ins. Disability affects attention, task initiation, focus, stamina, and study skills across all content areas.",
+      "math": {
+        "current_level": "Grade 4 on most recent iReady (Fall 2025).",
+        "strengths": "Has gotten better with multi-digit operations and integer rules.",
+        "growth_areas": "Multi-step word problems; problems involving multiple operations to simplify; using reference sheets and class notes."
+      },
+      "ela": {
+        "current_grade": "1.8 (standards-based; 3 = full mastery, 2 = partial mastery)",
+        "current_reading_level": "Grade 3 (iReady Fall 2025)",
+        "subscores": {
+          "vocabulary": "Grade 3",
+          "literature_comprehension": "Grade 3",
+          "informational_text_comprehension": "Grade 2"
+        },
+        "decoding_and_fluency": "Can decode most grade-level words and reads with adequate fluency.",
+        "comprehension": "Struggles to provide accurate answers to literal and inferential questions verbally or in writing. Reading homework with comprehension questions ranges 0–50% accuracy when completed independently.",
+        "stamina": "Low reading and writing stamina; requires frequent reminders to use comprehension skills (tracking text, annotating, rereading).",
+        "writing": "Still learning Riverstone's writing system. Working to write full paragraphs with claims, contextualized evidence, and analysis. Showing growth using graphic organizers and checklists.",
+        "with_1_on_1_support": "Can participate in writing activities at grade level.",
+        "independent_performance": "Below grade level (~50% accuracy).",
+        "small_group_uptake": "When offered small-group instruction in ELA, chooses to stay in whole group 80% of the time."
+      },
+      "engagement_pattern": "There is a clear pattern: academic frustration → avoidance behaviors. Rather than asking for help, Jasmine tends to shut down — quietly puts head down, asks to use the restroom multiple times, or disengages. Successful 1:1 but currently requires support to generalize these skills to group settings.",
+      "strengths_and_interests": [
+        "Likes to participate in class when calm and focused",
+        "Open to feedback, especially during 1-on-1 check-ins",
+        "Warm, gets along well with peers",
+        "Likes ELA, loves to help others, enjoys class jobs",
+        "Motivated by specific positive praise and peer talk",
+        "Enjoys drawing, dance, and time with peers and family"
+      ]
+    },
+    "behavioral_social_emotional": {
+      "summary": "New to Riverstone Prep, has adjusted relatively well. Attends counseling weekly and engages with her counselor. Prefers small-group and quiet activities.",
+      "strengths": [
+        "Can identify coping strategies in the counseling room",
+        "Increasing understanding of personal boundaries",
+        "Can distinguish her own emotions from how others might feel",
+        "Has shown ability to walk away from difficult situations"
+      ],
+      "challenges": [
+        "Struggles to regulate herself in class when frustrated; withdraws and shuts down",
+        "Sometimes shuts down rather than using strategies that work for her",
+        "Has spent significant time outside the classroom checking in with adults, leading to inconsistent classroom time"
+      ],
+      "bullying_vulnerability": "More vulnerable to bullying due to her disability. Goals and accommodations developed for social interactions and self-advocacy."
+    },
+    "communication": "N/A",
+    "additional_areas": "N/A"
+  },
+  "accommodations": {
+    "presentation": [
+      "Repeat directions",
+      "Reminders to pause, plan, proceed",
+      "Copy of teacher's notes"
+    ],
+    "response": [
+      "Reference sheets",
+      "Graphic organizers",
+      "Checklists"
+    ],
+    "timing": [
+      "Extra time",
+      "Frequent breaks",
+      "Scheduled breaks",
+      "1:1 check-ins",
+      "Reminder to remain engaged"
+    ],
+    "setting": [
+      "Small group (as needed)",
+      "Sit in the front of the room"
+    ]
+  },
+  "modifications": {
+    "content": null,
+    "instruction": "Multimodal, inclusion support, small group pull-outs when appropriate",
+    "output": null
+  },
+  "goals": [
+    {
+      "id": "goal-1-counseling",
+      "number": 1,
+      "area": "Counseling",
+      "baseline": "Engages and enjoys socializing in unstructured settings. In sessions, listens to instructions but struggles at times to use interventions when prompted. Can identify emotions others might feel in difficult situations in the counseling setting. Sometimes does not apply strategies in the classroom, leading to withdrawal/shutdown. Has shown ability to walk away from difficult situations; sometimes shuts down rather than using strategies that work for her.",
+      "annual_goal": "Jasmine will improve her self-regulation skills by using a taught calming strategy (deep breathing, movement break, fidget tool, sensory tool, or grounding exercise) to calm her body and re-engage back to tasks 4 out of 5 opportunities.",
+      "criteria": "in 80% of opportunities",
+      "method": "Observation; Work Samples",
+      "schedule": "End of the Quarter",
+      "responsible": "Social Worker",
+      "benchmarks": [
+        "Given fading adult support, recognize and describe physical cues of being triggered or frustrated (tense body, faster breathing, restlessness, lowered head) in 4 of 5 opportunities.",
+        "Independently request or initiate a calming strategy (movement break, breathing pattern, sensory tool, grounding exercise) when experiencing dysregulation in 4 of 5 opportunities.",
+        "When experiencing frustration or being triggered, use a taught self-regulation strategy and return to the classroom to engage in the assigned task, reflecting on the effectiveness of her strategy in 4 of 5 opportunities."
+      ]
+    },
+    {
+      "id": "goal-2-math",
+      "number": 2,
+      "area": "Mathematics",
+      "baseline": "Likes to participate when calm and focused. Has improved on multi-digit operations and integer rules. Working on increasing math problem-solving skills involving word problems.",
+      "annual_goal": "Improve problem solving of multi-step word problems and grade-level questions that involve multiple operations to simplify.",
+      "criteria": "From an average of 55% to 75%",
+      "method": "Curriculum Based Assessment",
+      "schedule": "End of the Quarter",
+      "responsible": "SE Classroom Teacher",
+      "benchmarks": [
+        "Increase skill solving word problems and show understanding with reasoning from 55% to 75%.",
+        "Improve skill when solving equations involving integers and order of operations from 55% to 75%.",
+        "Increase ability to utilize resources such as reference sheets and class notes provided from 55% to 75%."
+      ]
+    },
+    {
+      "id": "goal-3-ela",
+      "number": 3,
+      "area": "ELA",
+      "baseline": "Current ELA grade is 1.8 (standards-based). Reading at Grade 3 level (iReady Fall 2025); informational text comprehension at Grade 2. Difficulty understanding and writing about rigorous texts. Inconsistent engagement makes it hard to collect reliable independent-skill data. Often does not annotate, struggles to use reading strategies. Reading-homework comprehension answers 0–50% accuracy independently. Still learning Riverstone's writing system. With 1:1 adult support can participate at grade level; independent performance ~50% accuracy.",
+      "annual_goal": "Increase ability to comprehend complex texts to independently answer literal and inferential comprehension questions or writing prompts that meet grade-level rubrics.",
+      "criteria": "from 50% to 75%",
+      "method": "Work Samples; Curriculum Based Assessment Rubrics",
+      "schedule": "End of the Quarter",
+      "responsible": "SE Classroom Teacher",
+      "benchmarks": [
+        "Accurately annotate a given text for the prompt — labeled annotation focus, supporting detail, etc.",
+        "Independently answer literal comprehension questions about a text such as main idea, setting, or plot.",
+        "Write a claim that accurately answers each part of the question.",
+        "Independently find 3 effective pieces of textual evidence (or however many required) to support the claim and answers.",
+        "Write analysis showing how evidence is relevant to and contributes to the claim."
+      ]
+    }
+  ],
+  "services": [
+    {
+      "kind": "consultation",
+      "goal_ids": ["goal-2-math", "goal-3-ela"],
+      "type": "Academic Support",
+      "provider": "Special Education Teacher",
+      "location": "General Education Classroom",
+      "frequency": "Weekly 10 minutes",
+      "start": "2025-12-09",
+      "end": "2026-12-08"
+    },
+    {
+      "kind": "consultation",
+      "goal_ids": ["goal-1-counseling"],
+      "type": "Counseling",
+      "provider": "Counselor",
+      "location": "Counselor's Office",
+      "frequency": "Monthly 10 minutes",
+      "start": "2025-12-09",
+      "end": "2026-12-08"
+    },
+    {
+      "kind": "direct_in_general_ed",
+      "goal_ids": ["goal-2-math"],
+      "type": "Math",
+      "provider": "Special Education Teacher",
+      "location": "General Education Classroom",
+      "frequency": "Daily 55 minutes",
+      "start": "2025-12-09",
+      "end": "2026-12-08"
+    },
+    {
+      "kind": "direct_in_general_ed",
+      "goal_ids": ["goal-3-ela"],
+      "type": "English Language Arts",
+      "provider": "Special Education Teacher",
+      "location": "General Education Classroom",
+      "frequency": "Daily 55 minutes",
+      "start": "2025-12-09",
+      "end": "2026-12-08"
+    },
+    {
+      "kind": "direct_in_other_setting",
+      "goal_ids": ["goal-1-counseling"],
+      "type": "Counseling",
+      "provider": "Counselor",
+      "location": "Counselor's Office",
+      "frequency": "Weekly 30 minutes",
+      "start": "2025-12-09",
+      "end": "2026-12-08"
+    }
+  ],
+  "placement": {
+    "category": "Full Inclusion Program",
+    "outside_general_ed_pct": "<21% (80% inclusion)",
+    "rationale_for_pullout": "Counseling services outside of general education classroom for support in a private setting."
+  },
+  "assessments": {
+    "state": ["MCAS"],
+    "districtwide": ["Interim Assessment"],
+    "mcas_participation": {
+      "ela": "with accommodations",
+      "history_social_sciences": "with accommodations",
+      "math": "with accommodations",
+      "science_technology": "with accommodations",
+      "reading": "with accommodations"
+    },
+    "mcas_accommodations": [
+      "DF1 Small group test administration",
+      "DF3 Frequent brief supervised breaks",
+      "DF4 Separate or alternate test location",
+      "A9 Department-approved graphic organizer, checklist, or supplemental reference sheet (SR)"
+    ]
+  },
+  "teacher_quick_reference": {
+    "what_works": [
+      "1:1 check-ins and small-group settings (she does her best work here)",
+      "Specific positive praise (named behavior + impact)",
+      "Class jobs and helper roles",
+      "Graphic organizers, checklists, sentence stems",
+      "Reference sheets and copies of teacher notes",
+      "Multimodal presentation (visual + auditory + opportunity to draw/move)",
+      "Front-of-room seating to reduce distraction"
+    ],
+    "behavioral_warning_signs": [
+      "Putting head down",
+      "Repeated requests to use the restroom",
+      "Disengagement / going quiet after a difficult task is presented",
+      "Tense body, faster breathing, restlessness, lowered head"
+    ],
+    "preferred_calming_strategies": [
+      "Deep breathing",
+      "Movement break",
+      "Fidget tool",
+      "Sensory tool",
+      "Grounding exercise"
+    ],
+    "what_to_avoid": [
+      "Cold-calling on grade-level inferential questions without scaffolds",
+      "Asking her to read aloud lengthy grade-level passages without chunking",
+      "Long independent writing tasks without a graphic organizer or checklist",
+      "Public correction (use 1:1 redirection instead)"
+    ]
+  }
+}

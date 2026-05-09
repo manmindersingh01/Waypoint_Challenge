@@ -1,0 +1,123 @@
+{
+  "id": "accommodation-strategies",
+  "name": "Concrete Accommodation Strategies",
+  "summary": "How-to playbook for translating an IEP accommodation into a specific classroom action. Each entry maps to accommodations commonly listed in IEPs (and matches Jasmine's accommodations exactly).",
+  "strategies": {
+    "repeat_directions": {
+      "what_it_means": "Restating directions clearly after they are first given.",
+      "how_to_implement": [
+        "After whole-class directions, walk to the student's desk and repeat in 1–2 short sentences.",
+        "Have the student paraphrase the direction back to confirm understanding.",
+        "Print directions on a small card the student can re-read."
+      ],
+      "common_mistakes": [
+        "Repeating verbatim instead of simplifying.",
+        "Repeating loudly across the room (creates shame).",
+        "Repeating only once and assuming it stuck."
+      ]
+    },
+    "reminders_to_pause_plan_proceed": {
+      "what_it_means": "Pre-task prompts that interrupt the impulse to give up or freeze.",
+      "how_to_implement": [
+        "Before each segment, say: 'Pause. What's the first step?'",
+        "Use a written 'Pause-Plan-Proceed' sticky note at top of the handout.",
+        "Pair with a visible 3-step checklist for the task."
+      ]
+    },
+    "copy_of_teachers_notes": {
+      "what_it_means": "Pre-printed notes so the student isn't trying to listen, comprehend, AND write at the same time.",
+      "how_to_implement": [
+        "Provide a partial outline with key terms filled in and a few blanks for the student to complete.",
+        "Highlight the central idea sentence in the text.",
+        "Print the lesson's vocabulary and central-idea protocol on the same page."
+      ]
+    },
+    "reference_sheets": {
+      "what_it_means": "Always-available cheat sheets for protocols, vocabulary, and writing structures.",
+      "how_to_implement": [
+        "Central-idea reference: 'Topic + What the author says about the topic = Central Idea'.",
+        "Annotation key: ★ central idea, ✓ supporting detail, ? confused.",
+        "Claim-Evidence-Analysis frame for short responses."
+      ]
+    },
+    "graphic_organizers": {
+      "what_it_means": "Visual structures that mirror text or argument structure.",
+      "how_to_implement": [
+        "For this lesson: a 2-column 'Criteria | How Lowe's Definition Meets It' organizer.",
+        "Boxes for: Topic / Author's claim / Best evidence / Why it matters.",
+        "Flow diagram for paragraphs 5–7: Newcastle → Story Jasmine adopts → Actions she takes."
+      ]
+    },
+    "checklists": {
+      "what_it_means": "Step-by-step lists the student checks off as they work.",
+      "how_to_implement": [
+        "Use the lesson's built-in self-checklist (already in the short-response prompt).",
+        "Add a meta-checklist for the whole 45-min lesson: 'Read paragraph 1 ☐ Annotate central idea ☐ Answer DRQ 1A ☐ ...'",
+        "Pre-tick the first item to lower task-initiation friction."
+      ]
+    },
+    "extra_time": {
+      "what_it_means": "Untimed or extended-time access to tasks.",
+      "how_to_implement": [
+        "Pre-decide which questions can be skipped if running out of time (mark optional DRQs as 'stretch').",
+        "Allow short-response to be finished during a follow-up small-group block if needed.",
+        "Don't penalize for incomplete partner discussion — capture orally instead."
+      ]
+    },
+    "frequent_breaks": {
+      "what_it_means": "Short, scheduled breaks to prevent dysregulation, not just respond to it.",
+      "how_to_implement": [
+        "Plan a 60-second movement break between During Reading (15 min) and Independent Practice (20 min).",
+        "Pre-agree on a private signal (tap on desk, pencil flipped) the student can use to request an unplanned break.",
+        "Designate a 'reset spot' — front-of-room near the teacher, not the hallway."
+      ]
+    },
+    "scheduled_breaks": {
+      "what_it_means": "Breaks built into the lesson plan in advance, regardless of behavior.",
+      "how_to_implement": [
+        "Mark break times on a printed lesson timeline the student can see.",
+        "Use the scheduled break to do a 30-second self-check: 'Body? Brain? Ready?'"
+      ]
+    },
+    "one_on_one_check_ins": {
+      "what_it_means": "Brief 1:1 teacher conversations during the lesson.",
+      "how_to_implement": [
+        "After releasing students to independent practice, kneel next to the student's desk for a 90-second check.",
+        "Read the first MCQ aloud together; confirm she understands what's being asked.",
+        "End with specific positive praise tied to a behavior you observed."
+      ]
+    },
+    "reminder_to_remain_engaged": {
+      "what_it_means": "Subtle prompts to re-engage when attention drifts.",
+      "how_to_implement": [
+        "Pre-agreed nonverbal cue (touch desk corner, point to checklist).",
+        "Avoid public verbal callouts.",
+        "If head-down occurs, kneel beside her: 'I see you're feeling stuck. Want to use a movement break or look at this together?'"
+      ]
+    },
+    "small_group_as_needed": {
+      "what_it_means": "Pull-out or push-in small-group instruction for harder tasks.",
+      "how_to_implement": [
+        "Offer the partner-reading paragraphs (3–7) in a 3-student pod with the SE teacher pushing in.",
+        "Note: Jasmine declines small-group 80% of the time. Frame the offer as 'I'm running a small group at this table for the bulleted list — want to come?' rather than removing her.",
+        "Run independent practice in a small group setting if grade-level rigor is causing shutdown."
+      ]
+    },
+    "sit_in_the_front": {
+      "what_it_means": "Front-of-room seating to reduce distraction and keep the teacher within reach for check-ins.",
+      "how_to_implement": [
+        "Front + center, not front + corner.",
+        "Adjacent to a focused peer model, not next to a distractor.",
+        "Within line-of-sight of the teacher's primary instruction position."
+      ]
+    },
+    "multimodal_inclusion_support": {
+      "what_it_means": "Modification: instruction delivered through multiple sensory channels with co-teaching support.",
+      "how_to_implement": [
+        "Pair text with audio (teacher read-aloud or recorded).",
+        "Pair audio with visual anchors (icon-based vocabulary cards, image of Newcastle, a 'community' word web).",
+        "Co-teaching: gen ed teacher leads whole-group; SE teacher pushes in for chunked re-explanation."
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "waypoint-iep": {
+      "command": "node",
+      "args": ["/Users/manmindersingh/Desktop/assignment/dist/index.js"]
+    }
+  }
+}

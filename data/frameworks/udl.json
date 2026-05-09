@@ -1,0 +1,112 @@
+{
+  "id": "udl",
+  "name": "Universal Design for Learning (UDL)",
+  "source": "CAST UDL Guidelines 3.0 (summarized).",
+  "summary": "UDL provides three principles for designing inclusive instruction. Use these to plan lesson modifications: every modification should be tied to one of these principles.",
+  "principles": [
+    {
+      "id": "engagement",
+      "name": "Engagement — the 'WHY' of learning",
+      "purpose": "Build sustained motivation and self-regulation. Especially relevant for students whose disability includes shutdown/avoidance patterns.",
+      "checkpoints": [
+        {
+          "id": "engagement.recruiting_interest",
+          "name": "Recruit interest",
+          "examples": [
+            "Connect content to the student's lived community/identity (especially powerful for this lesson, whose topic IS community).",
+            "Offer choice in how to respond (oral, written, drawn, recorded).",
+            "Use names, peers, or topics the student already cares about as on-ramps."
+          ]
+        },
+        {
+          "id": "engagement.sustaining_effort",
+          "name": "Sustain effort and persistence",
+          "examples": [
+            "Chunk tasks into 5–10 minute segments with brief check-ins.",
+            "Pre-teach the goal and success criteria so the student knows what 'done' looks like.",
+            "Use specific, behavior-named positive praise ('I noticed you reread paragraph 5 — that's exactly what strong readers do').",
+            "Build in scheduled breaks before frustration arrives, not after."
+          ]
+        },
+        {
+          "id": "engagement.self_regulation",
+          "name": "Develop self-regulation",
+          "examples": [
+            "Pre-agree on a private signal the student can use to request a break (avoid public ask).",
+            "Embed coping-strategy reminders directly into the task (deep breathing, grounding, fidget).",
+            "Reflect at end of segment: 'What worked? What was hard?' — ties to counseling goal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "representation",
+      "name": "Representation — the 'WHAT' of learning",
+      "purpose": "Make information perceivable and comprehensible across modalities. Critical when a student is reading multiple grade levels below the assigned text.",
+      "checkpoints": [
+        {
+          "id": "representation.perception",
+          "name": "Perception",
+          "examples": [
+            "Multimodal text: provide audio version OR teacher read-aloud paired with the printed copy.",
+            "Visual support for vocabulary (icons, sketches).",
+            "Larger font / increased line spacing on the modified handout."
+          ]
+        },
+        {
+          "id": "representation.language_symbols",
+          "name": "Language and symbols",
+          "examples": [
+            "Pre-teach Tier 2 vocabulary with kid-friendly definitions.",
+            "Glossary in the margin for footnoted terms (Solidarity, Mafia, Newcastle United, etc.).",
+            "Sentence-level paraphrases of dense paragraphs (especially the bulleted lists in paragraph 2 and paragraph 8)."
+          ]
+        },
+        {
+          "id": "representation.comprehension",
+          "name": "Comprehension",
+          "examples": [
+            "Activate prior knowledge with a 1-minute talk: 'Name a community you belong to.'",
+            "Graphic organizers that mirror the text structure (criteria → definition → test).",
+            "Teach annotation symbols and model on paragraph 1 before releasing to independent."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "action_expression",
+      "name": "Action & Expression — the 'HOW' of learning",
+      "purpose": "Give students multiple ways to demonstrate what they know. Essential when independent written output is unreliable but oral/1:1 output is at grade level.",
+      "checkpoints": [
+        {
+          "id": "action.physical_action",
+          "name": "Physical action",
+          "examples": [
+            "Allow movement: highlighting, sticky-noting, walking to a chart to add an idea.",
+            "Movement break built into the 45-min lesson (between During Reading and Independent Practice)."
+          ]
+        },
+        {
+          "id": "action.expression_communication",
+          "name": "Expression and communication",
+          "examples": [
+            "Offer oral response as alternative to written response (record voice memo, partner-share, or 1:1 with teacher).",
+            "Provide sentence stems and claim/evidence/analysis frames.",
+            "Allow the short-response prompt to be answered as a labeled diagram + 2 sentences instead of a full paragraph."
+          ]
+        },
+        {
+          "id": "action.executive_function",
+          "name": "Executive function",
+          "examples": [
+            "Pre-printed checklist with each step of the task.",
+            "Goal-setting line at top of handout: 'My goal for this lesson is ____.'",
+            "Visible timer for each segment.",
+            "Reference sheet with the central-idea protocol always on the desk."
+          ]
+        }
+      ]
+    }
+  ],
+  "how_to_use": "When generating modifications, every concrete suggestion MUST be tagged with at least one UDL checkpoint id (e.g., 'representation.language_symbols'). This forces grounding in the framework rather than generic advice."
+}
